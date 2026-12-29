@@ -26,5 +26,5 @@ modules, `swaymsg`, i3ipc-python and other sway tools run unmodified.
 - [Differences from sway](https://github.com/swayward-wm/swayward/wiki/Differences-from-Sway)
 - [Testing and conformance](https://github.com/swayward-wm/swayward/wiki/Testing-and-Conformance)
 
-swayward is in beta. Bug reports and sway configs that don't behave go to
+Bug reports and sway configs that don't behave go to
 [swayward issues](https://github.com/swayward-wm/swayward/issues).
